@@ -13,8 +13,8 @@ Olá! Sou **Wesley Santos**, estudante de **Engenharia de Software** na Uniassel
 Estou construindo minha base em desenvolvimento e busco minha primeira oportunidade no mercado tech.
 
 - 🎓 Cursando Engenharia de Software
-- 🌱 Atualmente aprendendo: **Lógica de Programação, Git/GitHub e [Sua Linguagem aqui]**
-- 🎯 Objetivo: Me tornar um desenvolvedor [Backend/Frontend/Fullstack]
+- 🌱 Atualmente aprendendo: **Lógica de Programação, Git/GitHub e Linguagem Python**
+- 🎯 Objetivo: Me tornar um desenvolvedor
 - 📍 Brasil
 
 <!-- Tecnologias (Badges) -->
